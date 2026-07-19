@@ -1,6 +1,10 @@
 import { UserButton } from "@clerk/nextjs";
 import { currentActorId } from "@/lib/auth";
 
+// This shell is per-user (it reads the current actor), so it is rendered per
+// request, never statically prerendered at build time.
+export const dynamic = "force-dynamic";
+
 /**
  * The signed-in empty shell.
  *
