@@ -4,6 +4,7 @@
   "private": true,
   "description": "The Alignment Engine — a Note-graph mirror. v1 Wave 1 scaffold.",
   "type": "module",
+  "packageManager": "pnpm@11.15.0",
   "engines": {
     "node": ">=20"
   },
