@@ -1,0 +1,15 @@
+{
+  "pack_type": "lens",
+  "pack_id": "sample-lens",
+  "version": "v1",
+  "declares": {
+    "needs": ["signal.birth_date"],
+    "emits": ["facet.sample_trait"]
+  },
+  "body": {
+    "computation": "sample",
+    "copy": {
+      "facet.sample_trait": "A plain-language line we authored ourselves."
+    }
+  }
+}

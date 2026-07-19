@@ -1,0 +1,11 @@
+{
+  "pack_type": "lens",
+  "pack_id": "never-seen",
+  "version": "v7",
+  "declares": { "invented_tomorrow": true },
+  "body": {
+    "shape": "the-codebase-has-never-seen-this",
+    "nested": { "a": [1, 2, 3] },
+    "weird": "∆∫≈"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "pack_type": "taxonomy",
+  "pack_id": "mixed-good",
+  "version": "v1",
+  "body": { "areas": ["home", "health"] }
+}
