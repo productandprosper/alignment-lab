@@ -1,5 +1,5 @@
 import { UserButton } from "@clerk/nextjs";
-import { currentActorId } from "@/lib/auth";
+import { currentActorId, clerkConfigured } from "@/lib/auth";
 
 // This shell is per-user (it reads the current actor), so it is rendered per
 // request, never statically prerendered at build time.
@@ -22,10 +22,14 @@ export default async function Home() {
     <main className="shell">
       <header className="shell__bar">
         <span className="shell__mark">The Alignment Engine</span>
-        <UserButton />
+        {clerkConfigured ? <UserButton /> : null}
       </header>
       <section className="shell__body">
-        <p className="shell__line">You&rsquo;re in.</p>
+        <p className="shell__line">
+          {clerkConfigured
+            ? "You’re in."
+            : "You’re in. Add your Clerk keys to turn on sign-in."}
+        </p>
       </section>
     </main>
   );
