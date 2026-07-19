@@ -1,0 +1,12 @@
+# pnpm settings. Allow the build scripts we actually need:
+#   - esbuild:       required by vitest / tsx to compile TS
+#   - @clerk/shared: Clerk auth runtime
+#   - sharp:         Next.js image optimization
+allowBuilds:
+  "@clerk/shared": true
+  esbuild: true
+  sharp: true
+onlyBuiltDependencies:
+  - esbuild
+  - "@clerk/shared"
+  - sharp
