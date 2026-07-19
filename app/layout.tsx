@@ -1,6 +1,4 @@
 import type { Metadata } from "next";
-import { ClerkProvider } from "@clerk/nextjs";
-import { clerkConfigured } from "@/lib/auth";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -13,12 +11,9 @@ export default function RootLayout({
 }: {
   children: React.ReactNode;
 }) {
-  const tree = (
+  return (
     <html lang="en">
       <body>{children}</body>
     </html>
   );
-  // Only wrap in ClerkProvider when keys are configured, so the app builds and
-  // boots without Clerk set up yet (auth turns on when you add the keys).
-  return clerkConfigured ? <ClerkProvider>{tree}</ClerkProvider> : tree;
 }
